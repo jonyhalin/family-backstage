@@ -7,7 +7,7 @@ from typing import List
 from backend.core import get_db
 from backend.models import FamilyMember
 from backend.schemas.domain import EvidenceResponse
-from backend.main import get_current_member
+from backend.core.deps import get_current_member
 from backend.crud import tasks as crud_tasks
 from backend.crud import evidence as crud_evidence
 

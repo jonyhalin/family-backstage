@@ -7,7 +7,7 @@ from typing import List, Optional
 from backend.core import get_db
 from backend.models import FamilyMember
 from backend.schemas import TaskResponse, TaskCreate, TaskTransfer
-from backend.main import get_current_member
+from backend.core.deps import get_current_member
 from backend.crud import tasks as crud_tasks
 from backend.crud import members as crud_members
 
